@@ -6,10 +6,10 @@ airflow db init
 echo "Creating admin user..."
 airflow users create \
     --username admin \
-    --firstname FIRST_NAME \
-    --lastname LAST_NAME \
+    --firstname Tillmann \
+    --lastname Stralka \
     --role Admin \
-    --email admin@example.com \
+    --email TStralka@heringer-consulting.de \
     --password admin
 
 echo "Starting $1..."
